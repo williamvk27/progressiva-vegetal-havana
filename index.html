@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progressiva Vegetal Havana – Sem Formol | Pague Somente na Entrega</title>
+<meta name="description" content="Progressiva Vegetal Havana 500ml sem formol. Liso de salão em casa, brilho espelhado e zero frizz. Pague somente quando receber.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<style>
+  /* ============ IDENTIDADE HAVANA ============
+     Preto do frasco · Dourado do rótulo · Roxo da borboleta Havana · Creme/marfim */
+  :root{
+    --preto:#0E0C0A;
+    --preto-2:#1A1713;
+    --preto-3:#26221C;
+    --ouro:#C9A24A;
+    --ouro-claro:#E9CF86;
+    --ouro-escuro:#9A7628;
+    --ouro-grad:linear-gradient(135deg,#F3DC97 0%,#C9A24A 45%,#9A7628 75%,#E2C274 100%);
+    --roxo:#5B2C83;
+    --roxo-escuro:#3A1656;
+    --creme:#FBF7EF;
+    --creme-2:#F3ECDD;
+    --texto:#221E19;
+    --texto-suave:#6B6358;
+    --verde-ok:#2F8F4E;
+    --raio:18px;
+    --sombra:0 18px 50px -18px rgba(14,12,10,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Montserrat',system-ui,sans-serif;color:var(--texto);background:var(--creme);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .container{width:min(1120px,92%);margin-inline:auto}
+  .serif{font-family:'Playfair Display',Georgia,serif}
+  .dourado{background:var(--ouro-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .eyebrow{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ouro-escuro)}
+  .eyebrow.claro{color:var(--ouro-claro)}
+  section{padding:84px 0}
+  h2.titulo{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.15;margin:.5rem 0 1rem}
+  .sub{color:var(--texto-suave);font-size:1.05rem;max-width:640px}
+  .centro{text-align:center}
+  .centro .sub{margin-inline:auto}
+
+  /* Textura de lantejoulas douradas (inspirada no rótulo) */
+  .lantejoulas{
+    background-color:var(--preto);
+    background-image:
+      radial-gradient(circle at 50% 50%, rgba(233,207,134,.16) 0 3px, transparent 3.5px),
+      radial-gradient(circle at 50% 50%, rgba(201,162,74,.10) 0 3px, transparent 3.5px);
+    background-size:22px 22px, 22px 22px;
+    background-position:0 0, 11px 11px;
+  }
+
+  /* ============ BOTÃO CTA ============ */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+    font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.02rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;
+    color:var(--preto);background:var(--ouro-grad);background-size:200% 200%;
+    padding:1.1rem 2rem;border-radius:999px;border:0;cursor:pointer;
+    box-shadow:0 12px 30px -10px rgba(201,162,74,.75), inset 0 1px 0 rgba(255,255,255,.5);
+    transition:transform .2s ease, box-shadow .2s ease, background-position .6s ease;
+    animation:pulso 2.4s ease-in-out infinite;
+  }
+  .btn:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 18px 40px -10px rgba(201,162,74,.9)}
+  .btn svg{width:22px;height:22px;flex:none}
+  .btn.full{width:100%}
+  @keyframes pulso{0%,100%{box-shadow:0 12px 30px -10px rgba(201,162,74,.75),0 0 0 0 rgba(201,162,74,.45)}50%{box-shadow:0 12px 30px -10px rgba(201,162,74,.75),0 0 0 12px rgba(201,162,74,0)}}
+  .cta-nota{display:flex;align-items:center;justify-content:center;gap:.4rem;margin-top:.8rem;font-size:.82rem;font-weight:600;color:var(--texto-suave)}
+  .cta-nota svg{width:16px;height:16px;color:var(--verde-ok)}
+
+  /* ============ BARRA TOPO ============ */
+  .topbar{background:var(--roxo-escuro);color:#fff;font-size:.8rem;font-weight:600;letter-spacing:.04em;overflow:hidden;white-space:nowrap}
+  .topbar .faixa{display:inline-flex;gap:3rem;padding:.6rem 0;animation:rolar 28s linear infinite}
+  .topbar span{display:inline-flex;align-items:center;gap:.5rem}
+  .topbar b{color:var(--ouro-claro)}
+  @keyframes rolar{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ============ HEADER ============ */
+  header{background:var(--preto);border-bottom:1px solid rgba(201,162,74,.25)}
+  header .container{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
+  .logo{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:1.7rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
+  .logo .borboleta{width:30px;height:30px}
+  .selo-entrega{display:flex;align-items:center;gap:.5rem;color:var(--ouro-claro);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border:1px solid rgba(201,162,74,.45);padding:.45rem .9rem;border-radius:999px}
+  .selo-entrega svg{width:18px;height:18px}
+
+  /* ============ HERO ============ */
+  .hero{padding:56px 0 72px;background:
+      radial-gradient(900px 500px at 85% 20%, rgba(233,207,134,.35), transparent 60%),
+      radial-gradient(700px 400px at 0% 100%, rgba(91,44,131,.10), transparent 60%),
+      var(--creme);position:relative;overflow:hidden}
+  .hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+  .hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5.4vw,3.9rem);line-height:1.05;font-weight:800;color:var(--preto);margin:.8rem 0 1.1rem}
+  .hero h1 em{font-style:italic;font-weight:700}
+  .hero .lead{font-size:1.12rem;color:var(--texto-suave);max-width:520px;margin-bottom:1.6rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.8rem}
+  .chip{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--creme-2);padding:.5rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;box-shadow:0 4px 14px -8px rgba(0,0,0,.2)}
+  .chip i{width:8px;height:8px;border-radius:50%;background:var(--ouro);display:inline-block}
+  .estrelas{display:flex;align-items:center;gap:.6rem;margin-top:1.4rem;font-size:.88rem;color:var(--texto-suave)}
+  .estrelas .s{color:#E2A93B;letter-spacing:2px;font-size:1.05rem}
+  .hero-visual{position:relative}
+  .hero-visual .halo{position:absolute;inset:6% 6%;border-radius:50%;background:radial-gradient(circle, rgba(233,207,134,.55), rgba(201,162,74,.08) 60%, transparent 70%);filter:blur(10px)}
+  .hero-visual img{position:relative;mix-blend-mode:multiply;width:100%;max-width:520px;margin-inline:auto;
+    -webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(180deg,#000 97%,transparent);
+            mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(180deg,#000 97%,transparent)}
+  .card-oferta .lado-img img{-webkit-mask-composite:source-in;mask-composite:intersect;-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(180deg,#000 97%,transparent);mask-image:linear-gradient(90deg,transparent,#000 25%,#000 75%,transparent),linear-gradient(180deg,#000 97%,transparent)}
+  .tag-flutuante{position:absolute;background:var(--preto);color:#fff;border:1px solid rgba(201,162,74,.5);border-radius:14px;padding:.7rem 1rem;box-shadow:var(--sombra);font-size:.78rem;font-weight:600;line-height:1.3}
+  .tag-flutuante b{display:block;font-size:1.05rem;color:var(--ouro-claro)}
+  .tag-1{top:10%;left:-2%}
+  .tag-2{bottom:12%;right:-2%}
+
+  /* ============ FAIXA DE GARANTIAS ============ */
+  .faixa-garantias{background:var(--preto);color:#fff;padding:26px 0}
+  .faixa-garantias .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+  .fg-item{display:flex;align-items:center;gap:.8rem}
+  .fg-item .ic{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(201,162,74,.55);color:var(--ouro-claro)}
+  .fg-item .ic svg{width:22px;height:22px}
+  .fg-item b{display:block;font-size:.9rem;color:var(--ouro-claro)}
+  .fg-item span{font-size:.78rem;color:#cfc6b6}
+
+  /* ============ DOR / PROBLEMA ============ */
+  .dor .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .dor-lista{list-style:none;display:grid;gap:.8rem;margin-top:1.4rem}
+  .dor-lista li{display:flex;gap:.8rem;align-items:flex-start;background:#fff;border-radius:14px;padding:1rem 1.1rem;border:1px solid var(--creme-2)}
+  .dor-lista li span.x{flex:none;width:26px;height:26px;border-radius:50%;background:#F6E3E3;color:#B03A3A;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+  .img-moldura{border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);border:6px solid #fff}
+
+  /* ============ BENEFÍCIOS ============ */
+  .beneficios{color:#fff}
+  .beneficios .sub{color:#cfc6b6}
+  .ben-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.6rem}
+  .ben{background:linear-gradient(180deg,rgba(38,34,28,.92),rgba(20,18,15,.96));border:1px solid rgba(201,162,74,.28);border-radius:var(--raio);padding:1.6rem 1.3rem;transition:transform .25s, border-color .25s}
+  .ben:hover{transform:translateY(-4px);border-color:var(--ouro)}
+  .ben .ic{width:52px;height:52px;border-radius:14px;background:var(--ouro-grad);display:grid;place-items:center;color:var(--preto);margin-bottom:1rem}
+  .ben .ic svg{width:26px;height:26px}
+  .ben h3{font-size:1.02rem;margin-bottom:.35rem;color:#fff}
+  .ben p{font-size:.88rem;color:#bfb6a6}
+
+  /* ============ ATIVOS ============ */
+  .ativos .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+  .ativos-orb{position:relative;aspect-ratio:1;max-width:460px;margin-inline:auto;width:100%}
+  .orb-centro{position:absolute;inset:22%;border-radius:50%;background:var(--preto);display:grid;place-items:center;text-align:center;color:#fff;box-shadow:0 0 0 10px rgba(201,162,74,.15), 0 0 0 22px rgba(201,162,74,.07), var(--sombra)}
+  .orb-centro .serif{font-size:1.5rem;line-height:1.1}
+  .orb-centro small{display:block;margin-top:.4rem;font-size:.68rem;letter-spacing:.16em;color:var(--ouro-claro);text-transform:uppercase;font-weight:700}
+  .orb-item{position:absolute;width:31%;aspect-ratio:1;border-radius:50%;background:#fff;border:2px solid var(--ouro);display:grid;place-items:center;text-align:center;font-size:.72rem;font-weight:700;line-height:1.2;padding:.6rem;box-shadow:0 10px 24px -12px rgba(0,0,0,.3);color:var(--preto)}
+  .orb-item:nth-child(2){top:0;left:34.5%}
+  .orb-item:nth-child(3){top:24%;right:0}
+  .orb-item:nth-child(4){bottom:4%;right:9%}
+  .orb-item:nth-child(5){bottom:4%;left:9%}
+  .orb-item:nth-child(6){top:24%;left:0}
+  .ativos-lista{display:grid;gap:1rem;margin-top:1.6rem}
+  .ativo{display:flex;gap:1rem;align-items:flex-start}
+  .ativo .n{flex:none;width:38px;height:38px;border-radius:50%;background:var(--roxo);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+  .ativo b{display:block;font-size:1rem}
+  .ativo span{font-size:.9rem;color:var(--texto-suave)}
+
+  /* ============ RESULTADOS ============ */
+  .resultados{background:var(--creme-2)}
+  .ad-destaque{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;margin-top:2.6rem}
+  .galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+  .foto{border-radius:16px;overflow:hidden;position:relative;background:#ddd;box-shadow:0 12px 30px -16px rgba(0,0,0,.4)}
+  .foto img{width:100%;height:100%;object-fit:cover}
+  .galeria .foto{aspect-ratio:3/4}
+  .ad-destaque .foto:last-child{max-height:720px}
+  .foto .rotulo{position:absolute;left:.7rem;bottom:.7rem;background:rgba(14,12,10,.82);color:var(--ouro-claro);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .65rem;border-radius:999px;backdrop-filter:blur(4px)}
+  .contador{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:2.8rem}
+  .contador div{text-align:center}
+  .contador b{font-family:'Playfair Display',serif;font-size:2.6rem;display:block;line-height:1;color:var(--preto)}
+  .contador span{font-size:.82rem;color:var(--texto-suave);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+
+  /* ============ PARA TODOS OS CABELOS ============ */
+  .tipos{display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem;margin-top:2rem}
+  .tipo{padding:.75rem 1.3rem;border-radius:999px;background:#fff;border:1.5px solid var(--ouro);font-weight:700;font-size:.9rem}
+
+  /* ============ MODO DE USAR ============ */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem;counter-reset:p}
+  .passo{background:#fff;border-radius:var(--raio);padding:1.6rem;border:1px solid var(--creme-2);position:relative;counter-increment:p}
+  .passo::before{content:counter(p,decimal-leading-zero);font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:800;background:var(--ouro-grad);-webkit-background-clip:text;background-clip:text;color:transparent;display:block;line-height:1;margin-bottom:.6rem}
+  .passo h3{font-size:1rem;margin-bottom:.3rem}
+  .passo p{font-size:.9rem;color:var(--texto-suave)}
+
+  /* ============ PAGAMENTO NA ENTREGA ============ */
+  .cod{color:#fff;position:relative;overflow:hidden}
+  .cod .sub{color:#d5cbe0}
+  .cod-bg{background:linear-gradient(135deg,var(--roxo-escuro) 0%,#25103A 55%,var(--preto) 100%)}
+  .cod .grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+  .cod-passos{display:grid;gap:1rem;margin-top:1.8rem}
+  .cod-passo{display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.06);border:1px solid rgba(233,207,134,.22);border-radius:16px;padding:1.1rem 1.2rem}
+  .cod-passo .n{flex:none;width:40px;height:40px;border-radius:12px;background:var(--ouro-grad);color:var(--preto);display:grid;place-items:center;font-weight:800}
+  .cod-passo b{display:block;color:var(--ouro-claro)}
+  .cod-passo span{font-size:.9rem;color:#d8d0e2}
+  .cod-visual{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .cod-visual .foto{aspect-ratio:9/16}
+  .selo-cod{display:inline-flex;align-items:center;gap:.6rem;background:rgba(233,207,134,.12);border:1px solid var(--ouro);color:var(--ouro-claro);padding:.55rem 1rem;border-radius:999px;font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase}
+  .selo-cod svg{width:18px;height:18px}
+
+  /* ============ DEPOIMENTOS ============ */
+  .dep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem}
+  .dep{background:#fff;border-radius:var(--raio);padding:1.5rem;border:1px solid var(--creme-2);box-shadow:0 14px 34px -24px rgba(0,0,0,.35);display:flex;flex-direction:column}
+  .dep .s{color:#E2A93B;letter-spacing:2px}
+  .dep p{margin:.7rem 0 1.1rem;font-size:.94rem;flex:1}
+  .dep .autor{display:flex;align-items:center;gap:.7rem}
+  .dep .av{width:42px;height:42px;border-radius:50%;background:var(--ouro-grad);display:grid;place-items:center;font-weight:800;color:var(--preto)}
+  .dep .autor b{display:block;font-size:.9rem}
+  .dep .autor small{color:var(--verde-ok);font-weight:600;font-size:.75rem;display:flex;align-items:center;gap:.25rem}
+
+  /* ============ OFERTA ============ */
+  .oferta{background:radial-gradient(800px 420px at 50% 0%, rgba(233,207,134,.35), transparent 65%), var(--creme)}
+  .card-oferta{max-width:940px;margin:2.6rem auto 0;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(14,12,10,.55);border:1px solid rgba(201,162,74,.4)}
+  .card-oferta .lado-img{background:radial-gradient(circle at 50% 45%, #fff 0%, #FBF3DF 70%);display:grid;place-items:center;padding:2rem;position:relative}
+  .card-oferta .lado-img img{mix-blend-mode:multiply;max-width:360px;width:100%}
+  .fita{position:absolute;top:22px;left:-44px;transform:rotate(-45deg);background:var(--roxo);color:#fff;font-weight:800;font-size:.75rem;letter-spacing:.12em;padding:.45rem 3.2rem;text-transform:uppercase}
+  .card-oferta .lado-txt{padding:2.4rem 2.2rem;display:flex;flex-direction:column;justify-content:center}
+  .card-oferta h3{font-family:'Playfair Display',serif;font-size:1.7rem;line-height:1.15}
+  .card-oferta .vol{font-size:.85rem;color:var(--texto-suave);font-weight:600;margin:.3rem 0 1.2rem}
+  .inclui{list-style:none;display:grid;gap:.5rem;margin-bottom:1.5rem}
+  .inclui li{display:flex;gap:.55rem;align-items:center;font-size:.92rem;font-weight:500}
+  .inclui svg{width:18px;height:18px;color:var(--verde-ok);flex:none}
+  .preco-de{color:var(--texto-suave);font-size:.95rem}
+  .preco-de s{color:#B03A3A}
+  .preco-por{display:flex;align-items:baseline;gap:.4rem;margin:.1rem 0 .2rem}
+  .preco-por small{font-weight:700;font-size:1rem}
+  .preco-por b{font-family:'Playfair Display',serif;font-size:3.4rem;line-height:1;color:var(--preto)}
+  .parcela{font-size:.9rem;font-weight:600;color:var(--roxo);margin-bottom:1.4rem}
+  .economia{display:inline-block;background:#E9F5EC;color:var(--verde-ok);font-weight:700;font-size:.78rem;padding:.3rem .7rem;border-radius:999px;margin-bottom:.6rem}
+  .pague-entrega{display:flex;align-items:center;gap:.6rem;background:var(--preto);color:var(--ouro-claro);border-radius:12px;padding:.75rem 1rem;font-weight:700;font-size:.86rem;margin-bottom:1rem}
+  .pague-entrega svg{width:22px;height:22px;flex:none}
+
+  /* ============ GARANTIA ============ */
+  .garantia .box{display:grid;grid-template-columns:auto 1fr;gap:2.4rem;align-items:center;background:#fff;border-radius:26px;padding:2.6rem;border:1px solid var(--creme-2);box-shadow:var(--sombra);max-width:940px;margin-inline:auto}
+  .selo-7{width:170px;height:170px;border-radius:50%;background:var(--ouro-grad);display:grid;place-items:center;text-align:center;color:var(--preto);box-shadow:0 0 0 8px #fff, 0 0 0 10px var(--ouro), 0 20px 40px -16px rgba(154,118,40,.6)}
+  .selo-7 b{font-family:'Playfair Display',serif;font-size:3.4rem;line-height:.9;display:block}
+  .selo-7 span{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+
+  /* ============ FAQ ============ */
+  .faq-lista{max-width:820px;margin:2.4rem auto 0;display:grid;gap:.8rem}
+  details{background:#fff;border-radius:14px;border:1px solid var(--creme-2);overflow:hidden}
+  details[open]{border-color:var(--ouro)}
+  summary{cursor:pointer;list-style:none;padding:1.15rem 1.3rem;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:'+';flex:none;width:28px;height:28px;border-radius:50%;background:var(--preto);color:var(--ouro-claro);display:grid;place-items:center;font-size:1.1rem;transition:transform .25s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{padding:0 1.3rem 1.2rem;color:var(--texto-suave);font-size:.94rem}
+
+  /* ============ CTA FINAL ============ */
+  .final{color:#fff;text-align:center}
+  .final .sub{color:#cfc6b6}
+
+  /* ============ RODAPÉ ============ */
+  footer{background:#070605;color:#9c9384;font-size:.82rem;padding:48px 0 110px}
+  footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+  footer h4{color:var(--ouro-claro);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.8rem}
+  footer a{text-decoration:none}
+  footer a:hover{color:var(--ouro-claro)}
+  footer .legal{border-top:1px solid #1f1b16;padding-top:1.4rem;font-size:.74rem;line-height:1.7}
+
+  /* ============ CTA FIXO MOBILE ============ */
+  .cta-fixo{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(14,12,10,.96);backdrop-filter:blur(8px);border-top:1px solid rgba(201,162,74,.35);padding:.7rem 4%;display:none;align-items:center;gap:.8rem;transform:translateY(110%);transition:transform .35s ease}
+  .cta-fixo.on{transform:none}
+  .cta-fixo .p{color:#fff;line-height:1.15;white-space:nowrap}
+  .cta-fixo .p small{display:block;color:#a99f8e;font-size:.68rem;text-decoration:line-through}
+  .cta-fixo .p b{color:var(--ouro-claro);font-size:1.2rem}
+  .cta-fixo .btn{flex:1;padding:.85rem 1rem;font-size:.82rem;animation:none}
+
+  /* Revelar ao rolar */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.btn,.topbar .faixa{animation:none}}
+
+  /* ============ RESPONSIVO ============ */
+  @media (max-width:960px){
+    .hero .grid,.dor .grid,.ativos .grid,.cod .grid{grid-template-columns:1fr}
+    .hero-visual{order:-1;max-width:440px;margin-inline:auto}
+    .ben-grid{grid-template-columns:repeat(2,1fr)}
+    .faixa-garantias .grid{grid-template-columns:repeat(2,1fr);row-gap:1.2rem}
+    .galeria{grid-template-columns:repeat(2,1fr)}
+    .dep-grid{grid-template-columns:1fr}
+    .passos{grid-template-columns:1fr}
+    .card-oferta{grid-template-columns:1fr}
+    .garantia .box{grid-template-columns:1fr;text-align:center;justify-items:center}
+    footer .grid{grid-template-columns:1fr}
+    .cta-fixo{display:flex}
+  }
+  @media (max-width:600px){
+    section{padding:64px 0}
+    .hero{padding:12px 0 56px}
+    .hero .grid{gap:.5rem}
+    .hero-visual{max-width:300px}
+    .faixa-garantias .grid{grid-template-columns:1fr 1fr;gap:1rem .6rem}
+    .fg-item{gap:.55rem}
+    .fg-item .ic{width:38px;height:38px}
+    .fg-item b{font-size:.8rem}
+    .fg-item span{font-size:.7rem}
+    .hero .lead{font-size:1rem}
+    .btn{width:100%;padding:1.05rem 1.2rem;font-size:.92rem}
+    .ad-destaque{grid-template-columns:1fr}
+    .ben-grid{grid-template-columns:1fr}
+    .selo-entrega{font-size:.62rem;letter-spacing:.03em;padding:.4rem .7rem;white-space:nowrap}
+    .tag-1{left:-8%}
+    .tag-2{right:-13%}
+    .tag-flutuante{font-size:.68rem;padding:.5rem .7rem}
+    .tag-flutuante b{font-size:.9rem}
+    .card-oferta .lado-txt{padding:1.8rem 1.4rem}
+    .contador{gap:1.6rem}
+    .contador b{font-size:2.1rem}
+    .garantia .box{padding:2rem 1.4rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- Ícones reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/><path d="M19 17l.6 1.8L21 19l-1.4.4L19 21l-.6-1.6L17 19l1.4-.2z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s7 7.3 7 12.3a7 7 0 0 1-14 0c0-5 7-12.3 7-12.3z"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/><path d="M17.5 8a2.5 2.5 0 1 1 2 4H2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></symbol>
+  <symbol id="i-butterfly" viewBox="0 0 32 32"><defs><linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8E5BD0"/><stop offset=".55" stop-color="#5B2C83"/><stop offset="1" stop-color="#C9A24A"/></linearGradient></defs><path fill="url(#gb)" d="M16 15c-2-6-7-11-12-10-2 .4-2 3-.5 6 1.3 2.6 4 4 7 4.3-3 .6-5.5 2.4-5.5 5 0 2.6 2.5 3.4 5 2 3-1.7 5.2-4.6 6-7.3.8 2.7 3 5.6 6 7.3 2.5 1.4 5 .6 5-2 0-2.6-2.5-4.4-5.5-5 3-.3 5.7-1.7 7-4.3 1.5-3 1.5-5.6-.5-6-5-1-10 4-12 10z"/></symbol>
+</svg>
+
+<!-- BARRA TOPO -->
+<div class="topbar" aria-label="Avisos">
+  <div class="faixa">
+    <span>💰 <b>PAGUE SOMENTE NA ENTREGA</b></span>
+    <span>🚚 Enviamos para <b>todo o Brasil</b></span>
+    <span>⚡ Entrega <b>em até 24h</b> em algumas capitais e regiões</span>
+    <span>🛡️ <b>7 dias</b> de garantia</span>
+    <span>🌿 <b>100% sem formol</b></span>
+    <span>💰 <b>PAGUE SOMENTE NA ENTREGA</b></span>
+    <span>🚚 Enviamos para <b>todo o Brasil</b></span>
+    <span>⚡ Entrega <b>em até 24h</b> em algumas capitais e regiões</span>
+    <span>🛡️ <b>7 dias</b> de garantia</span>
+    <span>🌿 <b>100% sem formol</b></span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="container">
+    <a href="#topo" class="logo"><svg class="borboleta"><use href="#i-butterfly"/></svg><span class="dourado">Havana</span></a>
+    <div class="selo-entrega"><svg><use href="#i-cash"/></svg>Pagamento na entrega</div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="container grid">
+    <div>
+      <span class="eyebrow">Havana · Linha Profissional</span>
+      <h1>Liso de salão <em class="dourado">em casa</em>, sem formol e sem danificar.</h1>
+      <p class="lead">A <b>Progressiva Vegetal Havana</b> alisa, trata e devolve o brilho dos seus fios em uma única aplicação. Fórmula com queratina, colágeno, óleo de argan e proteínas da seda e do trigo.</p>
+      <div class="chips">
+        <span class="chip"><i></i>Até 3 meses de liso</span>
+        <span class="chip"><i></i>Rende até 10 aplicações</span>
+        <span class="chip"><i></i>Zero frizz</span>
+        <span class="chip"><i></i>Frasco 500ml</span>
+      </div>
+      <a href="#" class="btn js-cta"><svg><use href="#i-truck"/></svg>Quero pagar na entrega</a>
+      <div class="cta-nota" style="justify-content:flex-start"><svg><use href="#i-lock"/></svg>Você só paga quando o produto chegar na sua casa</div>
+      <div class="estrelas"><span class="s">★★★★★</span><span><b>+35 mil</b> cabelos transformados</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="halo"></div>
+      <img src="img/produto.jpg" alt="Frasco da Progressiva Vegetal Havana 500ml sem formol" width="1000" height="1000">
+      <div class="tag-flutuante tag-1"><b>Sem Formol</b>Fórmula vegetal</div>
+      <div class="tag-flutuante tag-2"><b>Pague na entrega</b>Sem risco para você</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAIXA DE GARANTIAS -->
+<div class="faixa-garantias">
+  <div class="container grid">
+    <div class="fg-item"><div class="ic"><svg><use href="#i-cash"/></svg></div><div><b>Pague na entrega</b><span>Nada antecipado</span></div></div>
+    <div class="fg-item"><div class="ic"><svg><use href="#i-truck"/></svg></div><div><b>Todo o Brasil</b><span>Envio rápido</span></div></div>
+    <div class="fg-item"><div class="ic"><svg><use href="#i-shield"/></svg></div><div><b>7 dias de garantia</b><span>Satisfação ou devolução</span></div></div>
+    <div class="fg-item"><div class="ic"><svg><use href="#i-leaf"/></svg></div><div><b>100% sem formol</b><span>Seguro para os fios</span></div></div>
+  </div>
+</div>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="container grid">
+    <div class="rv">
+      <span class="eyebrow">Você se identifica?</span>
+      <h2 class="titulo">Cansada de lutar contra o frizz todos os dias?</h2>
+      <p class="sub">Progressivas comuns prometem liso, mas entregam cheiro forte, ardência e fios quebradiços. Você merece um cabelo liso <b>e</b> saudável.</p>
+      <ul class="dor-lista">
+        <li><span class="x">✕</span><div>Frizz que volta no primeiro dia úmido</div></li>
+        <li><span class="x">✕</span><div>Horas de escova e chapinha toda semana</div></li>
+        <li><span class="x">✕</span><div>Química agressiva, cheiro forte e olhos ardendo</div></li>
+        <li><span class="x">✕</span><div>Gastar caro no salão a cada retoque</div></li>
+      </ul>
+    </div>
+    <div class="img-moldura rv">
+      <img src="img/antes-depois-1.jpg" alt="Antes e depois real de cliente usando a Progressiva Vegetal Havana" loading="lazy" width="900" height="815">
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios lantejoulas">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow claro">Benefícios</span>
+      <h2 class="titulo">Alisa <span class="dourado">e trata</span> ao mesmo tempo</h2>
+      <p class="sub">Praticidade de alisamento e tratamento em um só produto, com resultado de salão.</p>
+    </div>
+    <div class="ben-grid">
+      <div class="ben rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3>Liso instantâneo</h3><p>Liso perfeito sem sair de casa, já na primeira aplicação.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-spark"/></svg></div><h3>Brilho espelhado</h3><p>Brilho intenso e fios alinhados desde o primeiro uso.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-wind"/></svg></div><h3>Frizz controlado</h3><p>Fios disciplinados mesmo nos dias mais úmidos.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-drop"/></svg></div><h3>Hidratação profunda</h3><p>Maciez duradoura e fios recuperados e mais saudáveis.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-clock"/></svg></div><h3>Até 3 meses</h3><p>Alisamento duradouro, sem precisar de retoque toda hora.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-box"/></svg></div><h3>Rende até 10 aplicações</h3><p>Frasco de 500ml: muito mais economia que o salão.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-leaf"/></svg></div><h3>100% sem formol</h3><p>Sem cheiro forte e sem agredir fios e couro cabeludo.</p></div>
+      <div class="ben rv"><div class="ic"><svg><use href="#i-heart"/></svg></div><h3>Para todos os cabelos</h3><p>Crespos, cacheados, lisos, loiros, com ou sem química.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ATIVOS -->
+<section class="ativos">
+  <div class="container grid">
+    <div class="ativos-orb rv" aria-hidden="true">
+      <div class="orb-centro"><div><span class="serif dourado">Progressiva<br>Vegetal</span><small>Alisa sem danificar</small></div></div>
+      <div class="orb-item">Blend de vitaminas</div>
+      <div class="orb-item">Blend de aminoácidos</div>
+      <div class="orb-item">Proteínas da seda e do trigo</div>
+      <div class="orb-item">Queratina e colágeno</div>
+      <div class="orb-item">Óleo de argan</div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">Fórmula poderosa</span>
+      <h2 class="titulo">Ativos que nutrem enquanto alisam</h2>
+      <p class="sub">Cada ingrediente foi selecionado para garantir hidratação intensa, fortalecimento e brilho espetacular, sem agredir o cabelo.</p>
+      <div class="ativos-lista">
+        <div class="ativo"><div class="n">01</div><div><b>Queratina e colágeno</b><span>Repõem massa e reconstroem a fibra capilar.</span></div></div>
+        <div class="ativo"><div class="n">02</div><div><b>Óleo de argan</b><span>Nutrição profunda, maciez e brilho espelhado.</span></div></div>
+        <div class="ativo"><div class="n">03</div><div><b>Proteínas da seda e do trigo</b><span>Fios sedosos, leves e com movimento.</span></div></div>
+        <div class="ativo"><div class="n">04</div><div><b>Blend de vitaminas e aminoácidos</b><span>Fortalecem e protegem os fios durante o alisamento.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTADOS -->
+<section class="resultados" id="resultados">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow">Resultados reais</span>
+      <h2 class="titulo">Clientes reais, transformações reais</h2>
+      <p class="sub">Fotos enviadas por clientes e profissionais que já usam a Progressiva Vegetal Havana.</p>
+    </div>
+    <div class="ad-destaque">
+      <div class="foto rv"><img src="img/antes-depois-1.jpg" alt="Antes e depois – cliente Havana" loading="lazy"></div>
+      <div class="foto rv"><img src="img/antes-depois-2.jpg" alt="Antes e depois – resultados Havana" loading="lazy"></div>
+    </div>
+    <div class="galeria">
+      <div class="foto rv"><img src="img/resultado-1.jpg" alt="Resultado em cabelo com mechas" loading="lazy"><span class="rotulo">Com química</span></div>
+      <div class="foto rv"><img src="img/resultado-2.jpg" alt="Resultado em cabelo ruivo" loading="lazy"><span class="rotulo">Cabelo colorido</span></div>
+      <div class="foto rv"><img src="img/resultado-3.jpg" alt="Resultado em cabelo loiro platinado" loading="lazy"><span class="rotulo">Loiro platinado</span></div>
+      <div class="foto rv"><img src="img/resultado-4.jpg" alt="Resultado em cabelo escuro" loading="lazy"><span class="rotulo">Cabelo escuro</span></div>
+    </div>
+    <div class="contador rv">
+      <div><b data-count="35000">+35 mil</b><span>Cabelos transformados</span></div>
+      <div><b>3 meses</b><span>De liso duradouro</span></div>
+      <div><b>10x</b><span>Aplicações por frasco</span></div>
+    </div>
+    <div class="tipos rv">
+      <span class="tipo">Crespos</span><span class="tipo">Cacheados</span><span class="tipo">Ondulados</span><span class="tipo">Lisos com frizz</span><span class="tipo">Loiros</span><span class="tipo">Pretos</span><span class="tipo">Com ou sem química</span>
+    </div>
+    <div class="centro" style="margin-top:2.4rem">
+      <a href="#" class="btn js-cta"><svg><use href="#i-truck"/></svg>Quero esse resultado</a>
+      <div class="cta-nota"><svg><use href="#i-check"/></svg>Pagamento somente na entrega</div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGAMENTO NA ENTREGA -->
+<section class="cod cod-bg" id="como-funciona">
+  <div class="container grid">
+    <div class="rv">
+      <span class="selo-cod"><svg><use href="#i-cash"/></svg>Compra 100% segura</span>
+      <h2 class="titulo" style="margin-top:1rem">Você <span class="dourado">só paga quando receber</span>. Simples assim.</h2>
+      <p class="sub">Nada de pagamento antecipado, nada de risco. Você recebe a sua progressiva em casa e paga na hora da entrega.</p>
+      <div class="cod-passos">
+        <div class="cod-passo"><div class="n">1</div><div><b>Faça seu pedido</b><span>Clique no botão e informe seus dados de entrega.</span></div></div>
+        <div class="cod-passo"><div class="n">2</div><div><b>Confirme e agende</b><span>Nossa equipe confirma o pedido e agenda a melhor data de entrega para você.</span></div></div>
+        <div class="cod-passo"><div class="n">3</div><div><b>Receba em casa</b><span>Enviamos para todo o Brasil. Em algumas capitais e regiões, entrega em até 24h.</span></div></div>
+        <div class="cod-passo"><div class="n">4</div><div><b>Pague na entrega</b><span>Só paga quando o produto estiver em suas mãos.</span></div></div>
+      </div>
+      <div style="margin-top:2rem">
+        <a href="#" class="btn js-cta"><svg><use href="#i-cal"/></svg>Agendar minha entrega</a>
+      </div>
+    </div>
+    <div class="cod-visual rv">
+      <div class="foto"><img src="img/envio.jpg" alt="Pedidos Havana sendo despachados" loading="lazy"><span class="rotulo">Envios diários</span></div>
+      <div class="foto"><img src="img/whatsapp.jpg" alt="Mensagem de cliente satisfeita no WhatsApp" loading="lazy"><span class="rotulo">Cliente feliz</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depoimentos">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow">Quem usa, ama</span>
+      <h2 class="titulo">O que nossas clientes dizem</h2>
+    </div>
+    <div class="dep-grid">
+      <div class="dep rv"><span class="s">★★★★★</span><p>“Simplesmente perfeita! Meu cabelo ficou super liso, brilhoso e sem frizz. A entrega foi MUITO rápida, chegou antes do esperado!”</p><div class="autor"><div class="av">J</div><div><b>Jéssica Fernandes</b></div></div></div>
+      <div class="dep rv"><span class="s">★★★★★</span><p>“Nunca mais fico sem! A progressiva alisou meu cabelo sem danificar e deixou um cheiro maravilhoso. Recomendo demais!”</p><div class="autor"><div class="av">V</div><div><b>Viviane Marcondes</b></div></div></div>
+      <div class="dep rv"><span class="s">★★★★★</span><p>“Alisamento perfeito e sem cheiro forte! A progressiva é maravilhosa, e a entrega foi relâmpago! Muito satisfeita com a compra.”</p><div class="autor"><div class="av">L</div><div><b>Lurdes De Brito</b></div></div></div>
+      <div class="dep rv"><span class="s">★★★★★</span><p>“Produto incrível! Meu cabelo ficou desmaiado e com um brilho surreal. Chegou em 2 dias, superou minhas expectativas!”</p><div class="autor"><div class="av">C</div><div><b>Camila Franco</b></div></div></div>
+      <div class="dep rv"><span class="s">★★★★★</span><p>“Vale cada centavo! Meu cabelo ficou liso de salão, sem precisar de retoque. Amei!”</p><div class="autor"><div class="av">L</div><div><b>Leisa</b></div></div></div>
+      <div class="dep rv"><span class="s">★★★★★</span><p>“O meu cabelo ficou muito bom, eu amei! Chegou rápido, super recomendo!”</p><div class="autor"><div class="av">M</div><div><b>Maria Almeida</b></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MODO DE USAR -->
+<section class="modo" style="background:var(--creme-2)">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow">Fácil de aplicar</span>
+      <h2 class="titulo">Modo de usar</h2>
+      <p class="sub">Resultado profissional em casa, em poucos passos.</p>
+    </div>
+    <div class="passos">
+      <div class="passo rv"><h3>Lave os cabelos</h3><p>Use um shampoo de limpeza profunda para remover resíduos e abrir as cutículas dos fios.</p></div>
+      <div class="passo rv"><h3>Aplique o produto</h3><p>Com os cabelos úmidos, aplique a progressiva por todo o comprimento, evitando a raiz.</p></div>
+      <div class="passo rv"><h3>Distribua</h3><p>Espalhe uniformemente por todo o comprimento dos fios.</p></div>
+      <div class="passo rv"><h3>Deixe agir</h3><p>Aguarde de 40 a 60 minutos. Se preferir, use touca térmica para potencializar a ação.</p></div>
+      <div class="passo rv"><h3>Retire o excesso</h3><p>Enxágue apenas o suficiente, sem retirar todo o produto.</p></div>
+      <div class="passo rv"><h3>Seque e pranche</h3><p>Seque com secador e passe a prancha em mechas finas, de 8 a 12 vezes por mecha.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow">Oferta especial</span>
+      <h2 class="titulo">Liso perfeito por um preço imbatível</h2>
+      <p class="sub">A escolha certa para quem quer cabelos lisos, hidratados e sem frizz por mais tempo.</p>
+    </div>
+    <div class="card-oferta rv">
+      <div class="lado-img">
+        <span class="fita">Oferta</span>
+        <img src="img/produto.jpg" alt="Progressiva Vegetal Havana 500ml" loading="lazy">
+      </div>
+      <div class="lado-txt">
+        <h3>Progressiva Vegetal Havana Sem Formol</h3>
+        <div class="vol">Frasco 500ml · Linha Profissional</div>
+        <ul class="inclui">
+          <li><svg><use href="#i-check"/></svg>Alisamento de até 3 meses</li>
+          <li><svg><use href="#i-check"/></svg>Rende até 10 aplicações</li>
+          <li><svg><use href="#i-check"/></svg>Lisos, hidratados e sem frizz</li>
+          <li><svg><use href="#i-check"/></svg>7 dias de garantia</li>
+        </ul>
+        <span class="economia">Você economiza R$ <span class="js-economia">100,00</span></span>
+        <div class="preco-de">De <s>R$ <span class="js-preco-de">250,00</span></s> por apenas</div>
+        <div class="preco-por"><small>R$</small><b class="js-preco-por">150,00</b></div>
+        <div class="parcela">ou parcele em até 12x</div>
+        <div class="pague-entrega"><svg><use href="#i-cash"/></svg>Pague somente quando receber em casa</div>
+        <a href="#" class="btn full js-cta"><svg><use href="#i-bag"/></svg>Agendar minha entrega</a>
+        <div class="cta-nota"><svg><use href="#i-shield"/></svg>Sem pagamento antecipado · Compra segura</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia" style="padding-top:20px">
+  <div class="container">
+    <div class="box rv">
+      <div class="selo-7"><div><b>7</b><span>dias de<br>garantia</span></div></div>
+      <div>
+        <span class="eyebrow">Risco zero</span>
+        <h2 class="titulo" style="font-size:clamp(1.6rem,3.4vw,2.2rem)">Seu cabelo perfeito ou seu dinheiro de volta</h2>
+        <p class="sub">Não gostou do resultado? Sem problemas. Você tem 7 dias para devolver o produto e receber seu dinheiro de volta, sem burocracia. E como o pagamento é feito só na entrega, você compra com total tranquilidade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" style="padding-top:20px">
+  <div class="container">
+    <div class="centro rv">
+      <span class="eyebrow">Dúvidas</span>
+      <h2 class="titulo">Perguntas frequentes</h2>
+    </div>
+    <div class="faq-lista">
+      <details><summary>Como funciona o pagamento na entrega?</summary><p>Você faz o pedido, nossa equipe confirma e agenda a entrega, e você paga somente quando o produto chegar na sua casa. Nenhum pagamento é feito antecipadamente.</p></details>
+      <details><summary>A progressiva realmente alisa o cabelo?</summary><p>Sim! Ela proporciona um liso perfeito, sem frizz e com brilho espelhado desde a primeira aplicação, sem danificar os fios.</p></details>
+      <details><summary>A progressiva contém formol?</summary><p>Não. A fórmula é livre de formol, garantindo um alisamento seguro, sem cheiro forte e sem agredir os fios ou o couro cabeludo.</p></details>
+      <details><summary>Funciona no meu tipo de cabelo?</summary><p>Sim. É indicada para todos os tipos de cabelo: crespos, cacheados, ondulados, lisos, loiros, pretos, com ou sem química.</p></details>
+      <details><summary>Quanto tempo dura o efeito?</summary><p>O alisamento dura até 3 meses, dependendo do tipo de cabelo e dos cuidados pós-aplicação.</p></details>
+      <details><summary>Quantas aplicações rende o frasco?</summary><p>O frasco de 500ml rende até 10 aplicações, variando conforme o comprimento e o volume do cabelo.</p></details>
+      <details><summary>A progressiva resseca ou danifica os fios?</summary><p>Pelo contrário! A fórmula contém queratina, colágeno, óleo de argan e proteínas que deixam os cabelos sedosos, alinhados e hidratados.</p></details>
+      <details><summary>Em quanto tempo meu pedido chega?</summary><p>Enviamos para todo o Brasil. Em algumas capitais e regiões a entrega acontece em até 24h; nas demais, chega em poucos dias, conforme a sua região.</p></details>
+      <details><summary>A progressiva tem garantia?</summary><p>Sim! Você tem 7 dias de garantia. Se não gostar do resultado, devolvemos o seu dinheiro.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final lantejoulas">
+  <div class="container rv">
+    <span class="eyebrow claro">Sua vez</span>
+    <h2 class="titulo">Junte-se a mais de <span class="dourado">35 mil mulheres</span> com o liso dos sonhos</h2>
+    <p class="sub" style="margin:0 auto 2rem">Peça agora, receba em casa e pague somente na entrega.</p>
+    <a href="#" class="btn js-cta"><svg><use href="#i-truck"/></svg>Quero minha progressiva</a>
+    <div class="cta-nota" style="color:#bfb6a6"><svg><use href="#i-lock"/></svg>Pagamento somente na entrega · 7 dias de garantia</div>
+  </div>
+</section>
+
+<!-- RODAPÉ -->
+<footer>
+  <div class="container">
+    <div class="grid">
+      <div>
+        <a href="#topo" class="logo" style="margin-bottom:.6rem"><svg class="borboleta"><use href="#i-butterfly"/></svg><span class="dourado">Havana</span></a>
+        <p>Cosméticos profissionais para cabelos lindos, saudáveis e cheios de brilho.</p>
+      </div>
+      <div>
+        <h4>Fale conosco</h4>
+        <p><a href="https://wa.me/5521959234616?text=Ol%C3%A1!%20Quero%20pedir%20a%20Progressiva%20Vegetal%20Havana%20500ml%20com%20pagamento%20na%20entrega.">WhatsApp: (21) 95923-4616</a><br>havanacosmeticosbio@gmail.com</p>
+      </div>
+      <div>
+        <h4>Compra segura</h4>
+        <p>🔒 Site seguro<br>💰 Pagamento na entrega<br>🛡️ 7 dias de garantia</p>
+      </div>
+    </div>
+    <div class="legal">
+      <p>© <span id="ano">2026</span> Havana Comércio Ltda · CNPJ 54.666.048/0001-62 · Todos os direitos reservados.</p>
+      <p>Resultados podem variar de pessoa para pessoa. Este site não é afiliado ao Facebook ou a nenhuma de suas entidades. Facebook e Instagram são marcas registradas da Meta Platforms, Inc.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CTA FIXO MOBILE -->
+<div class="cta-fixo" id="ctaFixo">
+  <div class="p"><small>R$ <span class="js-preco-de">250,00</span></small><b>R$ <span class="js-preco-por">150,00</span></b></div>
+  <a href="#" class="btn js-cta">Pagar na entrega</a>
+</div>
+
+<script>
+  /* =========================================================
+     CONFIGURAÇÃO — edite apenas aqui
+     LINK_PEDIDO: cole o link do checkout / WhatsApp / formulário.
+     Enquanto estiver vazio, os botões levam até a seção de oferta.
+     ========================================================= */
+  const CONFIG = {
+    LINK_PEDIDO: "https://wa.me/5521959234616?text=Ol%C3%A1!%20Quero%20pedir%20a%20Progressiva%20Vegetal%20Havana%20500ml%20com%20pagamento%20na%20entrega.",          // ex.: "https://wa.me/55XXXXXXXXXXX?text=Quero%20a%20Progressiva"
+    ABRIR_EM_NOVA_ABA: false,
+    PRECO_DE: 250.00,
+    PRECO_POR: 150.00
+  };
+
+  (function(){
+    const fmt = v => v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
+    document.querySelectorAll('.js-preco-de').forEach(e => e.textContent = fmt(CONFIG.PRECO_DE));
+    document.querySelectorAll('.js-preco-por').forEach(e => e.textContent = fmt(CONFIG.PRECO_POR));
+    document.querySelectorAll('.js-economia').forEach(e => e.textContent = fmt(CONFIG.PRECO_DE - CONFIG.PRECO_POR));
+
+    const oferta = document.getElementById('oferta');
+    document.querySelectorAll('.js-cta').forEach(btn => {
+      if (CONFIG.LINK_PEDIDO) {
+        btn.href = CONFIG.LINK_PEDIDO;
+        if (CONFIG.ABRIR_EM_NOVA_ABA) { btn.target = '_blank'; btn.rel = 'noopener'; }
+      } else {
+        btn.addEventListener('click', e => {
+          e.preventDefault();
+          // Sem link ainda: rola até a oferta (se já estiver nela, não faz nada)
+          const r = oferta.getBoundingClientRect();
+          if (r.top > 80 || r.bottom < 0) oferta.scrollIntoView({behavior:'smooth', block:'start'});
+        });
+      }
+    });
+
+    document.getElementById('ano').textContent = new Date().getFullYear();
+
+    // Animação ao rolar
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+    // CTA fixo no mobile após sair do hero
+    const fixo = document.getElementById('ctaFixo');
+    const hero = document.getElementById('topo');
+    new IntersectionObserver(([en]) => fixo.classList.toggle('on', !en.isIntersecting)).observe(hero);
+  })();
+</script>
+</body>
+</html>
