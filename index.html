@@ -647,7 +647,7 @@
       </div>
     </div>
     <div class="legal">
-      <p>© <span id="ano">2026</span> Havana Comércio Ltda · CNPJ 54.666.048/0001-62 · Todos os direitos reservados.</p>
+      <p>Página de divulgação de afiliado independente. Produto fabricado por Havana Comércio Ltda, CNPJ 54.666.048/0001-62.</p>
       <p>Resultados podem variar de pessoa para pessoa. Este site não é afiliado ao Facebook ou a nenhuma de suas entidades. Facebook e Instagram são marcas registradas da Meta Platforms, Inc.</p>
     </div>
   </div>
@@ -693,7 +693,6 @@
       }
     });
 
-    document.getElementById('ano').textContent = new Date().getFullYear();
 
     // Animação ao rolar
     const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } }), {threshold:.12});
