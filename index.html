@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Progressiva Vegetal Havana – Sem Formol | Lume Ofertas</title>
 <meta name="description" content="Progressiva Vegetal Havana 500ml sem formol. Liso de salão em casa, brilho espelhado e zero frizz. Pague somente quando receber.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,900&family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
 <style>
   /* ============ IDENTIDADE HAVANA ============
      Preto do frasco · Dourado do rótulo · Roxo da borboleta Havana · Creme/marfim */
@@ -83,8 +85,10 @@
   header{background:var(--preto);border-bottom:1px solid rgba(201,162,74,.25)}
   header .container{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0}
   .logo{font-family:'Playfair Display',serif;font-style:italic;font-weight:700;font-size:1.7rem;text-decoration:none;display:flex;align-items:center;gap:.5rem}
-  .logo .simbolo{width:28px;height:28px;flex:none;color:var(--ouro-claro)}
-  .logo span{white-space:nowrap}
+  .logo .simbolo{width:52px;height:44px;flex:none}
+  .logo .marca{display:block;white-space:nowrap;line-height:1;font-family:'Archivo','Montserrat',sans-serif;font-style:normal;text-transform:uppercase}
+  .logo .marca b{display:block;font-size:1.15rem;font-weight:900;font-stretch:125%;letter-spacing:.03em}
+  .logo .marca small{display:block;margin-top:.32rem;font-size:.62rem;font-weight:600;letter-spacing:.17em;color:#d8cdb8}
   .selo-entrega{display:flex;align-items:center;gap:.5rem;color:var(--ouro-claro);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border:1px solid rgba(201,162,74,.45);padding:.45rem .9rem;border-radius:999px}
   .selo-entrega svg{width:18px;height:18px}
 
@@ -298,10 +302,8 @@
     .btn{width:100%;padding:1.05rem 1.2rem;font-size:.92rem}
     .ad-destaque{grid-template-columns:1fr}
     .ben-grid{grid-template-columns:1fr}
-    header .container{gap:.6rem}
-    .logo{font-size:1.3rem;gap:.35rem}
-    .logo .simbolo{width:22px;height:22px}
-    .selo-entrega{font-size:.58rem;letter-spacing:.02em;padding:.4rem .6rem;gap:.35rem;white-space:nowrap}
+    header .container{justify-content:center}
+    .selo-entrega{display:none}
     .tag-1{left:-8%}
     .tag-2{right:-9%}
     .tag-flutuante{font-size:.68rem;padding:.5rem .7rem}
@@ -318,6 +320,7 @@
 
 <!-- Ícones reutilizáveis -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-lume" viewBox="256 238 512 438"><defs><linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="262" y1="243" x2="762" y2="670"><stop offset="0" stop-color="#F3DC97"/><stop offset=".55" stop-color="#D2AC55"/><stop offset="1" stop-color="#B98F3C"/></linearGradient></defs><path d="M302 468a210 210 0 0 1 420 0" fill="none" stroke="url(#gl)" stroke-width="30"/><path d="M724 560q0 78-98 92" fill="none" stroke="url(#gl)" stroke-width="14"/><g fill="url(#gl)"><rect x="262" y="440" width="62" height="130" rx="30"/><rect x="700" y="440" width="62" height="130" rx="30"/><circle cx="626" cy="652" r="18"/><path fill-rule="evenodd" d="M332 330h360v190a40 40 0 0 1-40 40H502l-70 60v-60h-60a40 40 0 0 1-40-40zM473 375v103h86v-27h-53v-76z"/></g></symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
   <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1z"/><path d="M16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
   <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/></symbol>
@@ -353,7 +356,7 @@
 <!-- HEADER -->
 <header>
   <div class="container">
-    <a href="#topo" class="logo"><svg class="simbolo"><use href="#i-spark"/></svg><span class="dourado">Lume Ofertas</span></a>
+    <a href="#topo" class="logo"><svg class="simbolo" aria-hidden="true"><use href="#i-lume"/></svg><span class="marca"><b class="dourado">Lume Ofertas</b><small>Pague ao receber</small></span></a>
     <div class="selo-entrega"><svg><use href="#i-cash"/></svg>Pagamento na entrega</div>
   </div>
 </header>
@@ -638,7 +641,7 @@
   <div class="container">
     <div class="grid">
       <div>
-        <a href="#topo" class="logo" style="margin-bottom:.6rem"><svg class="simbolo"><use href="#i-spark"/></svg><span class="dourado">Lume Ofertas</span></a>
+        <a href="#topo" class="logo" style="margin-bottom:.6rem"><svg class="simbolo" aria-hidden="true"><use href="#i-lume"/></svg><span class="marca"><b class="dourado">Lume Ofertas</b><small>Pague ao receber</small></span></a>
         <p>Pagamento somente na entrega, sujeito à cobertura do CEP.</p>
       </div>
       <div>
